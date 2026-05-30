@@ -1,4 +1,4 @@
-# Agent
+# Agent - CREA 
 # Autonomous WhatsApp AI Assistant (OpenClaw Architecture)
 
 I built a self-hosted, privacy-first AI digital double that manages my WhatsApp chats when I'm away or offline. Running completely locally on Linux using the OpenClaw framework, this agent automatically handles scheduling, checks my availability, and answers personal FAQs using a local knowledge base.
